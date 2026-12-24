@@ -14,7 +14,7 @@ I'm **Zishuo Wang**, a software engineering student at **LUT University (Finland
 
 | Project | Stack | What it does |
 | --- | --- | --- |
-| **[lut-timetable](https://github.com/wzs39/lut-timetable)** | TypeScript · Electron · Capacitor | Cross-platform desktop (Windows) & Android timetable app for LUT University students. Supports native SISU/TimeEdit sync, cross-source deduplication, offline caching, 40+ PRs, and automated multi-platform CI releases. |
+| **[lut-timetable](https://github.com/wzs39/lut-timetable)** | TypeScript · Electron · Capacitor | Cross-platform desktop (Windows) & Android timetable app for LUT University students. Native SISU/TimeEdit sync, cross-source deduplication, offline caching, 40+ PRs, and 48 automated CI releases (720+ downloads). |
 | **[dsh-skill-edit-fidelity](https://github.com/wzs39/dsh-skill-edit-fidelity)** | Python (zero deps) | Executable edit-fidelity linter for AI coding workflows. Detects 21 failure modes across byte & structural layers—including Trojan Source bidi controls, zero-width characters, homoglyphs, mojibake, silent truncation, lost definitions, and hallucinated imports. |
 | **[IrisReader](https://github.com/wzs39/IrisReader)** | Kotlin · Jetpack Compose · Room | Local-first, 12-module native Android reader (novels, comics, PDFs) with Room FTS4 search, Tink/Keystore encrypted storage, and an open plugin contract. |
 | **[litree-galaxy](https://github.com/wzs39/litree-galaxy)** | TypeScript · React 19 · Three.js | Interactive 2D semantic knowledge graph & optional 3D constellation for dependency-aware learning, with Vitest/Playwright tests and live [GitHub Pages deployment](https://wzs39.github.io/litree-galaxy/). |
